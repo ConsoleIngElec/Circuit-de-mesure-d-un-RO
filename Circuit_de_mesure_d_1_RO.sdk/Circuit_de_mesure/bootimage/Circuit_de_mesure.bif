@@ -1,0 +1,8 @@
+//arch = zynqmp; split = false; format = BIN
+the_ROM_image:
+{
+	[fsbl_config]a53_x64
+	[bootloader]C:\Users\cmbouba\Mes_projets_pour_le_stage\Code_de_test\Circuit_de_mesure_d_1_RO\Circuit_de_mesure_d_1_RO.sdk\FSBL\Debug\FSBL.elf
+	[destination_device = pl]C:\Users\cmbouba\Mes_projets_pour_le_stage\Code_de_test\Circuit_de_mesure_d_1_RO\Circuit_de_mesure_d_1_RO.sdk\mesure_wrapper_hw_platform_0\mesure_wrapper.bit
+	[destination_cpu = a53-0]C:\Users\cmbouba\Mes_projets_pour_le_stage\Code_de_test\Circuit_de_mesure_d_1_RO\Circuit_de_mesure_d_1_RO.sdk\Circuit_de_mesure\Debug\Circuit_de_mesure.elf
+}

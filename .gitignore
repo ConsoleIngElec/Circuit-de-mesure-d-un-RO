@@ -1,0 +1,12 @@
+# On ignore tous les dossiers générés par Vivado
+/Circuit_de_mesure_d_1_RO.cache/
+/Circuit_de_mesure_d_1_RO.hw/
+/Circuit_de_mesure_d_1_RO.runs/
+/Circuit_de_mesure_d_1_RO.tmp/
+/Circuit_de_mesure_d_1_RO.ip_user_files/
+
+# On ignore les fichiers de log et journaux
+*.jou
+*.log
+*.str
+.Xil/
