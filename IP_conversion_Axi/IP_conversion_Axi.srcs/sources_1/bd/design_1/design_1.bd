@@ -1,0 +1,20 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x0",
+      "device": "xczu3eg-sbva484-1-i",
+      "name": "design_1",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2018.3"
+    },
+    "design_tree": {
+      "IP_Conversion_Axi_0": ""
+    },
+    "components": {
+      "IP_Conversion_Axi_0": {
+        "vlnv": "IMS.bordeaux:user:IP_Conversion_Axi:1.0",
+        "xci_name": "design_1_IP_Conversion_Axi_0_0"
+      }
+    }
+  }
+}
